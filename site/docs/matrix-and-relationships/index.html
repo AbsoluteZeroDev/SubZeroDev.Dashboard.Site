@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Matrix and relationships | SubZeroDev.Dashboard</title><meta name="description" content="The project table, the dependency map and the charts."><link rel="canonical" href="https://project-dashboard.subzerodev.com/docs/matrix-and-relationships/"><link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../page.css"></head><body>
+<header class="bar">
+  <a class="mark" href="../../index.html" style="text-decoration:none"><img src="../../mark.svg" width="26" height="26" alt="">SubZeroDev.Dashboard</a>
+  <nav>
+    <a href="../../docs/morning-brief/index.html">Morning brief</a>
+    <a href="../../docs/matrix-and-relationships/index.html">Matrix and relationships</a>
+    <a href="../../docs/evidence/index.html">Where facts come from</a>
+  </nav>
+</header>
+<main class="doc">
+  <section>
+    <h1>Matrix and Relationships</h1>
+    <p>The matrix lists every project with its purpose, stage, next action and warning signals. You can filter it by lifecycle, source health or organization, and search by name or purpose.</p>
+    <figure>
+      <a href="../../screenshots/matrix.png"><img src="../../screenshots/matrix.png" width="1047" height="561" loading="lazy" alt="Project matrix grouped into actionable and blocked, with each made-up project’s purpose, stage and next action"></a>
+      <figcaption>The project matrix, grouped by what can be worked on now.</figcaption>
+    </figure>
+  </section>
+  <section>
+    <h2>Recording What Only You Know</h2>
+    <p>A repository cannot say what a project is for. You record its purpose, desired outcome, lifecycle, actions and prerequisites, and each change keeps its revision. A project can cover several repositories.</p>
+  </section>
+  <section>
+    <h2>Dependencies</h2>
+    <p>A dependency names two projects and a condition, such as &ldquo;version 1.0 is published&rdquo;. It is met, not met or unknown. Activity in a repository never marks it met on its own. The map puts each prerequisite to the left of what waits on it, and warns about loops.</p>
+    <figure>
+      <a href="../../screenshots/map.png"><img src="../../screenshots/map.png" width="851" height="229" loading="lazy" alt="Dependency map: Tidepool Sync leads to Harbor Notes, Lantern CLI and Signal Box, and Harbor Notes leads to Orchard Site"></a>
+      <figcaption>The dependency map. A dashed line is a condition that is not met, a dotted one is not verified.</figcaption>
+    </figure>
+  </section>
+</main>
+<footer><p>Part of <a href="https://subzerodev.com/">SubZeroDev</a>. The source is private.</p></footer>
+</body></html>

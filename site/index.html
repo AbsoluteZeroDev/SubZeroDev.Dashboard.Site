@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SubZeroDev.Dashboard: what to work on next, and why</title><meta name="description" content="A private web app that keeps the purpose, state, dependencies and next action of many projects in one place, with a morning brief that says why each item is there."><link rel="canonical" href="https://project-dashboard.subzerodev.com/"><link rel="icon" href="mark.svg" type="image/svg+xml"><link rel="stylesheet" href="page.css"></head><body>
+<header class="bar">
+  <a class="mark" href="index.html" style="text-decoration:none"><img src="mark.svg" width="26" height="26" alt="">SubZeroDev.Dashboard</a>
+  <nav>
+    <a href="docs/morning-brief/index.html">Morning brief</a>
+    <a href="docs/matrix-and-relationships/index.html">Matrix and relationships</a>
+    <a href="docs/evidence/index.html">Where facts come from</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Private app &middot; no public release</p>
+      <h1>What to Work on Next, and Why</h1>
+      <p class="lead">SubZeroDev.Dashboard is a web app for one person with many projects. It keeps each project&rsquo;s purpose, state, dependencies and next action in one place, and each morning it suggests where to start.</p>
+      <p class="actions">
+        <a class="button" href="docs/morning-brief/index.html">How the brief works</a>
+        <a href="docs/evidence/index.html">Where its facts come from</a>
+      </p>
+    </div>
+    <figure>
+      <a href="screenshots/map.png"><img src="screenshots/map.png" width="851" height="229" loading="lazy" alt="Dependency map: Tidepool Sync leads to Harbor Notes, Lantern CLI and Signal Box, and Harbor Notes leads to Orchard Site"></a>
+      <figcaption>The dependency map. A dashed line is a condition that is not met, a dotted one is not verified.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>The Problem</h2>
+    <div class="columns">
+      <div>
+        <h3>Finding Your Place Again</h3>
+        <p>Coming back to a project means reading code, notes and pull requests to remember what it was for and what came next.</p>
+      </div>
+      <div>
+        <h3>Hidden Waiting</h3>
+        <p>One project waits on a release or a decision in another, and nothing says so until you are in the middle of it.</p>
+      </div>
+      <div>
+        <h3>Guessing Passed Off as Status</h3>
+        <p>Recent commits are not progress, and a merged change is not an installed one.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The Morning Brief</h2>
+    <p class="intro">Up to five things you can start now, one per project, each with the reason it is there. Blocked work, decisions and missing evidence are listed apart.</p>
+    <figure>
+      <a href="screenshots/brief.png"><img src="screenshots/brief.png" width="1047" height="1291" loading="lazy" alt="Morning brief with two ranked actions for made-up projects, each with its priority and the reason it was chosen"></a>
+      <figcaption>The morning brief. Every project here is made up.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Every Project in One Table</h2>
+    <p class="intro">Purpose, stage and next action for each project, grouped by what you can do with it today.</p>
+    <figure>
+      <a href="screenshots/matrix.png"><img src="screenshots/matrix.png" width="1047" height="561" loading="lazy" alt="Project matrix grouped into actionable and blocked, with each made-up project’s purpose, stage and next action"></a>
+      <figcaption>The project matrix, grouped by what can be worked on now.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>What It Holds To</h2>
+    <ul class="edges">
+      <li>A fact it cannot read is shown as unknown. It is never counted as passing or as none.</li>
+      <li>Your own recorded actions come before anything it works out from a repository.</li>
+      <li>The ranking is a fixed set of rules. No model decides what is urgent.</li>
+      <li>It reads GitHub. It does not write back to it, and it does not carry out tasks for you.</li>
+      <li>Only its owner can sign in.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How It Runs</h2>
+    <p>It runs in Docker with PostgreSQL, on your own machine or a server. It is built for its author&rsquo;s own use: there is no hosted service, sign-up or download.</p>
+  </section>
+</main>
+<footer><p>Part of <a href="https://subzerodev.com/">SubZeroDev</a>. The source is private.</p></footer>
+</body></html>
