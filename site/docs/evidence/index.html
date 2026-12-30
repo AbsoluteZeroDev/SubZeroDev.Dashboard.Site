@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Where facts come from | SubZeroDev.Dashboard</title><meta name="description" content="What the Dashboard reads, how often, and how it treats what it cannot read."><link rel="canonical" href="https://project-dashboard.subzerodev.com/docs/evidence/"><link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../page.css"></head><body>
+<header class="bar">
+  <a class="mark" href="../../index.html" style="text-decoration:none"><img src="../../mark.svg" width="26" height="26" alt="">SubZeroDev.Dashboard</a>
+  <nav>
+    <a href="../../docs/morning-brief/index.html">Morning brief</a>
+    <a href="../../docs/matrix-and-relationships/index.html">Matrix and relationships</a>
+    <a href="../../docs/evidence/index.html">Where facts come from</a>
+  </nav>
+</header>
+<main class="doc">
+  <section>
+    <h1>Where Facts Come From</h1>
+    <p>Three kinds of fact are kept apart: what you recorded, what was read from a source, and what was worked out from those two.</p>
+  </section>
+  <section>
+    <h2>Sources</h2>
+    <table>
+      <thead><tr><th scope="col">Source</th><th scope="col">What It Gives</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">You</th><td>Purpose, outcome, lifecycle, actions and prerequisites.</td></tr>
+        <tr><th scope="row">GitHub</th><td>Build results, pull requests and their reviews, releases, deployments and open issues.</td></tr>
+        <tr><th scope="row">Documents</th><td>The stage and next step written in briefs, plans and notes you select, with the excerpt that says so.</td></tr>
+        <tr><th scope="row">The running service</th><td>A health check against an address you give it.</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section>
+    <h2>Refreshing</h2>
+    <p>A nightly job reads the sources again. <em>Refresh projects</em> reads GitHub on demand. If a read fails, the earlier evidence stays and the failure is shown.</p>
+  </section>
+  <section>
+    <h2>Unknown Stays Unknown</h2>
+    <p>A build that could not be read is not passing. A deployment reported as successful is not proof the service is healthy. A document that says work is done is a claim, and a failing build beside it is listed as a gap.</p>
+  </section>
+  <section>
+    <h2>Asking From an Assistant</h2>
+    <p>An assistant you connect and sign in can list projects and read a project&rsquo;s context, the morning brief and the refresh status. Those tools are read-only.</p>
+  </section>
+</main>
+<footer><p>Part of <a href="https://subzerodev.com/">SubZeroDev</a>. The source is private.</p></footer>
+</body></html>

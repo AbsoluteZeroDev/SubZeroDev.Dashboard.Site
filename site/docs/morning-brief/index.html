@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The morning brief | SubZeroDev.Dashboard</title><meta name="description" content="What the morning brief shows, how it is ranked and what you can do with each item."><link rel="canonical" href="https://project-dashboard.subzerodev.com/docs/morning-brief/"><link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../page.css"></head><body>
+<header class="bar">
+  <a class="mark" href="../../index.html" style="text-decoration:none"><img src="../../mark.svg" width="26" height="26" alt="">SubZeroDev.Dashboard</a>
+  <nav>
+    <a href="../../docs/morning-brief/index.html">Morning brief</a>
+    <a href="../../docs/matrix-and-relationships/index.html">Matrix and relationships</a>
+    <a href="../../docs/evidence/index.html">Where facts come from</a>
+  </nav>
+</header>
+<main class="doc">
+  <section>
+    <h1>The Morning Brief</h1>
+    <p>The brief is a list of up to five things you can start now, one per project. It is built from a saved snapshot of the portfolio, so it does not change while you read it. It shows when the snapshot was published and why each item is there.</p>
+    <figure>
+      <a href="../../screenshots/brief.png"><img src="../../screenshots/brief.png" width="1047" height="1291" loading="lazy" alt="Morning brief with two ranked actions for made-up projects, each with its priority and the reason it was chosen"></a>
+      <figcaption>The morning brief. Every project here is made up.</figcaption>
+    </figure>
+  </section>
+  <section>
+    <h2>What Is Kept Apart</h2>
+    <ul class="edges">
+      <li><strong>Blocked work</strong>: something it depends on is not met, or not verified.</li>
+      <li><strong>Decisions</strong>: the next step is a choice only you can make.</li>
+      <li><strong>Missing evidence</strong>: not enough is known to suggest anything.</li>
+      <li><strong>Changes</strong>: what moved since the previous snapshot.</li>
+    </ul>
+    <p>Held and archived projects are left out.</p>
+  </section>
+  <section>
+    <h2>The Order</h2>
+    <p>Items you pinned come first. Then your own actions, by priority, due date, impact and effort. A project with no action of its own can still appear because of what its repositories and documents show, in roughly this order:</p>
+    <ol class="edges">
+      <li>A failing check on the running service.</li>
+      <li>A failing build on the default branch, or a failed production deployment.</li>
+      <li>A pull request that needs you: conflicts, requested changes, open review threads, a failing check, a review or a merge.</li>
+      <li>Merged work that has waited to be deployed or released.</li>
+      <li>The next step written in the project&rsquo;s documents.</li>
+      <li>The oldest open issue, when nothing else is left.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>What You Can Do With an Item</h2>
+    <ul class="edges">
+      <li><strong>Dismiss or defer</strong> it, with a reason. It returns if the work materially changes.</li>
+      <li><strong>Pin</strong> it to the top, <strong>accept</strong> it for today, or ask to <strong>verify</strong> it first.</li>
+      <li><strong>Copy a handoff</strong>: a short text with the item and its evidence, to start a work session with.</li>
+      <li><strong>Mark the brief reviewed</strong>, so the next one shows what changed since.</li>
+    </ul>
+  </section>
+</main>
+<footer><p>Part of <a href="https://subzerodev.com/">SubZeroDev</a>. The source is private.</p></footer>
+</body></html>
